@@ -1,4 +1,4 @@
-Here's a template for `options`
+Here's a template for `options`, which user pass in through the APIs
 
 ```js
 var options = 
