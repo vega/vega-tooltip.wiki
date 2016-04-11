@@ -10,7 +10,7 @@ var options =
 		'field1': 
 		{ 
 			title: 'title1',
-			type: 'number' | 'time' | undefined, // if undefined, we don't use the provided format. instead, we do datalib auto format 
+			formatType: 'number' | 'time' | undefined, // if undefined, we don't use the provided format. instead, we do datalib auto format 
 			format: string-specifier // remove timeUnit
 		}
 	}
