@@ -3,20 +3,21 @@ Here's a template for `options`, which user pass in through the APIs
 ```js
 var options = 
 {
-	/* visible to users */
-	fields: ['field1', 'field2', 'field3'],
-	fieldConfigs: // (1) user provides, (2) vlSpec supplements
-	{	
-		'field1': 
-		{ 
-			title: 'title1',
-			formatType: 'number' | 'time' | undefined, // if undefined, we don't use the provided format. instead, we do datalib auto format 
-			format: string-specifier // remove timeUnit
-		}
-	}
-	colorTheme: 'light' | 'dark',
+    showAllFields: true | false | undefined, // true by default, undefined equals true
+    customFields: [
+      {
+         field: 'field1', // user provides (vlSpec supplements when showAllFields === true || undefined)
+         title: ...,              	// user provides, vlSpec supplements
+         formatType: ..., 			// user provides, vlSpec supplements
+         format: string-specifier,	// user provides, vlSpec supplements
 
-	/* not visible to users */
-	bin: ['field1', 'field2'] // vlSpec supplements this
+         aggregate: 'min', 			// vlSpec supplements
+         timeUnit: 'yearmonth'      // vlSpec supplements
+         bin: true | false   		// vlSpec supplements
+      },
+      ...
+    }],
+    
+    colorTheme: 'light' | 'dark'
 };
 ```
