@@ -4,7 +4,7 @@ Here's a template for `options`, which user pass in through the APIs
 var options = 
 {
     showAllFields: true | false | undefined, // true by default, undefined equals true
-    customFields: [
+    fields: [
       {
          field: 'field1', // user provides (vlSpec supplements when showAllFields === true || undefined)
          title: ...,              	// user provides, vlSpec supplements
