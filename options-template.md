@@ -6,7 +6,7 @@ var options =
     showAllFields: true | false | undefined, // true by default, undefined equals true
     fields: [
       {
-         field: 'field1', // user provides (vlSpec supplements when showAllFields === true || undefined)
+         field: 'field1', // user provides, vlSpec supplements underscore prefixes
          title: ...,              	// user provides, vlSpec supplements
          formatType: ..., 			// user provides, vlSpec supplements
          format: string-specifier,	// user provides, vlSpec supplements
