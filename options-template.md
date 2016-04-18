@@ -6,14 +6,12 @@ var options =
     showAllFields: true | false | undefined, // true by default, undefined equals true
     fields: [
       {
-         field: 'field1', // user provides, vlSpec supplements when showAllFields is true or undefined
+         field: 'field1', // user provides, vlSpec supplements underscore prefixes and/or field names
          title: ...,              	// user provides, vlSpec supplements
          formatType: ..., 			// user provides, vlSpec supplements
          format: string-specifier,	// user provides, vlSpec supplements
 
-         aggregate: 'min', 			// user provides, vlSpec supplements
-         timeUnit: 'yearmonth'      // vlSpec supplements
-         bin: true | false   		// vlSpec supplements
+         aggregate: 'min', 			// user provides
       },
       ...
     }],
