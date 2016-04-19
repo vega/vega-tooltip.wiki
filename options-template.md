@@ -12,6 +12,7 @@ var options =
          format: string-specifier,	// user provides, vlSpec supplements
 
          aggregate: 'min', 			// user provides
+         bin: true | false | undefined, 	// vlSpec supplements, user should never have to provide
       },
       ...
     }],
