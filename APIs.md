@@ -2,21 +2,21 @@
 
 `vg.tooltip(vgView[, options])`
 
-`vgView` is the Vega View of the visualization
-
-`options` can specify to show all fields or to show custom fields in the tooltip and can provide titles and formats for those fields
+| Parameter       | Type           | Description     |
+| :-------------- |:--------------:| :-------------- |
+| `vgView`        | [Vega View](https://github.com/vega/vega/wiki/Runtime#view-component-api) | The visualization view. |
+| `options`       | Object         | Options to customize the tooltip. See [`options`](https://github.com/vega/vega-lite-tooltip/wiki/APIs#options) for details. |
 
 
 # vl.tooltip
 
 `vl.tooltip(vgView, vlSpec[, options])`
 
-`vgView` is the Vega View of the visualization
-
-`vlSpec` is the Vega-Lite specification of the visualization
-
-`options` can specify to show all fields or to show custom fields in the tooltip and can provide titles and formats for those fields
-
+| Parameter       | Type           | Description     |
+| :-------------- |:--------------:| :-------------- |
+| `vgView`        | [Vega View](https://github.com/vega/vega/wiki/Runtime#view-component-api) | The visualization view. |
+| `vlSpec`        | Object         | The Vega-Lite specification of the visualization. |
+| `options`       | Object         | Options to customize the tooltip. See [`options`](https://github.com/vega/vega-lite-tooltip/wiki/APIs#options) for details. |
 
 
 # options
@@ -24,21 +24,20 @@
 ```js
 var options =
 {
-    showAllFields: true | false,
-    fields: [
-      {
-         field: 'field1',
-         title: 'Field One',
-         formatType: 'time' | 'number' | 'string', 			
-         format: string-specifier,
-         aggregate: operation,
-      },
-      ...
-    }],
-    colorTheme: 'light' | 'dark'
+  showAllFields: true | false,
+  fields: [
+    {
+       field: 'field1',
+       title: 'Field One',
+       formatType: 'time' | 'number' | 'string', 			
+       format: string-specifier,
+       aggregate: operation,
+    },
+    ...
+  }],
+  colorTheme: 'light' | 'dark'
 };
 ```
-
 
 | Property        | Type           | Description     |
 | :-------------- |:--------------:| :-------------- |
