@@ -21,6 +21,8 @@
 
 # options
 
+`options` can customize the content and look of the tooltip. Here is a template of `options`. All of its properties are optional.
+
 ```js
 var options =
 {
