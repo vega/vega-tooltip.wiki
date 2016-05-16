@@ -1,3 +1,12 @@
+# vg.tooltip
+
+`vg.tooltip(vgView[, options])`
+
+`vgView` is the Vega View of the visualization
+
+`options` can specify to show all fields or to show custom fields in the tooltip and can provide titles and formats for those fields
+
+
 # vl.tooltip
 
 `vl.tooltip(vgView, vlSpec[, options])`
@@ -8,14 +17,6 @@
 
 `options` can specify to show all fields or to show custom fields in the tooltip and can provide titles and formats for those fields
 
-
-# vg.tooltip
-
-`vg.tooltip(vgView[, options])`
-
-`vgView` is the Vega View of the visualization
-
-`options` can specify to show all fields or to show custom fields in the tooltip and can provide titles and formats for those fields
 
 
 # options
