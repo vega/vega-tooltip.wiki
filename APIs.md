@@ -5,7 +5,7 @@
 | Parameter       | Type           | Description     |
 | :-------------- |:--------------:| :-------------- |
 | `vgView`        | [Vega View](https://github.com/vega/vega/wiki/Runtime#view-component-api) | The visualization view. |
-| `options`       | Object         | Options to customize the tooltip. See [`options`](https://github.com/vega/vega-lite-tooltip/wiki/APIs#options) for details. |
+| `options`       | Object         | Options to customize the tooltip. See [options](#options) for details. |
 
 
 # vl.tooltip
@@ -19,7 +19,7 @@
 | `options`       | Object         | Options to customize the tooltip. See [`options`](https://github.com/vega/vega-lite-tooltip/wiki/APIs#options) for details. |
 
 
-# options
+(#options)
 
 `options` can customize the content and look of the tooltip. Here is a template of `options`. All of its properties are optional.
 
