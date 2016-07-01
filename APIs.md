@@ -1,4 +1,4 @@
-# vg.tooltip
+# [vg.tooltip](#vgtooltip)
 
 `vg.tooltip(vgView[, options])`
 
@@ -8,7 +8,7 @@
 | `options`       | Object         | Options to customize the tooltip. See [options](#options) for details. |
 
 
-# vl.tooltip
+# [vl.tooltip](#vltooltip)
 
 `vl.tooltip(vgView, vlSpec[, options])`
 
@@ -16,7 +16,7 @@
 | :-------------- |:--------------:| :-------------- |
 | `vgView`        | [Vega View](https://github.com/vega/vega/wiki/Runtime#view-component-api) | The visualization view. |
 | `vlSpec`        | Object         | The Vega-Lite specification of the visualization. |
-| `options`       | Object         | Options to customize the tooltip. See [`options`](https://github.com/vega/vega-lite-tooltip/wiki/APIs#options) for details. |
+| `options`       | Object         | Options to customize the tooltip. See [options](#options) for details. |
 
 
 # [options](#options)
