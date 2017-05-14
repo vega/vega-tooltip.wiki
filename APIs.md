@@ -37,6 +37,11 @@ var options =
     },
     ...
   }],
+  delay: number,
+  offset: {
+    x: number,
+    y: number
+  }
   colorTheme: "light" | "dark"
   onAppear: function(),
   onDisappear: function(),
@@ -48,6 +53,8 @@ var options =
 | :-------------- |:--------------:| :-------------- |
 | `showAllFields` | Boolean        | If `true`, show all data fields of a visualization in the tooltip. If `false`, only show fields specified in the `fields` array in the tooltip. <br>__Default value:__ `true`|
 | `fields`        | Array          | An array of fields to be displayed in the tooltip when `showAllFields` is `false`. It also contains the format for fields even though `showAllFields` is set to `true`. See [fields](#fields) for more details.|
+| `delay`         | Number         | Delay time for the tooltip to appear <br>__Default value:__ `100 ms` |
+| `offset`        | Object         | The offset in pixel from the mouse cursor in `x` and `y` coordinate where the tooltip should be displayed <br>__Default value: `x: 10px`, `y: 10px` |
 | `colorTheme`    | String         | A color theme picker. <br>__Supported values:__ `"light"` and `"dark"`. <br>__Default value:__ `"light"` <br>To further customize, overwrite the `.vl-tooltip` class in your CSS. |
 | `onAppear`      | Function       | Callback function to invoke when tooltip appears. |
 | `onDisappear`   | Function       | Callback function to invoke when tooltip disappears. |
