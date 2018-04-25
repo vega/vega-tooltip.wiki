@@ -1,1 +1,1 @@
-Welcome to the vega-tooltip wiki!
+Welcome to the Vega Tooltip wiki!
